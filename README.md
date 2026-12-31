@@ -32,6 +32,7 @@ A curated list of resources, models, and tools for securing AI agents.
 
 - [ClawSec Monitor](https://github.com/chrisochrisochriso-cmyk/clawsec-monitor) — A transparent HTTP/HTTPS proxy for inspecting agent traffic and detecting secret leakage, sensitive-file access, command injection, reverse shells, and suspicious outbound connections.
 - [Meridian Portal](https://github.com/chrisochrisochriso-cmyk/meridian-portal) — An AI agent security honeypot that uses canary tokens to test prompt injection, social engineering, false attestations, confabulation, and unsupported verification claims.
+- [Model Armor inspection records](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/model-armor) — Reads existing Google Cloud Model Armor results to distinguish inspected messages from messages that skipped inspection.
 
 ## Contributing
 
